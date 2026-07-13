@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>TaxWatch</title>
+<title>2027 절세달력</title>
 
 <!-- ===================================================================
      ▣ 영상 설정
@@ -233,6 +233,7 @@
   const errName = document.getElementById('errName');
   document.getElementById('title').textContent = TITLES[m] || "";
   document.getElementById('desc').textContent  = DESCRIPTIONS[m] || "";
+  document.title = "2027 절세달력" + (TITLES[m] ? ": " + TITLES[m] : "");
 
   video.src = VIDEO;
   video.addEventListener('loadedmetadata', () => video.setAttribute('data-ready', ''));
